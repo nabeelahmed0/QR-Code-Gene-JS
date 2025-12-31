@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+  background: radial-gradient(circle at top, #0b2a3a, #03151f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #0f5b6d;
+  padding: 25px;
+  width: 340px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card h2 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.card input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  margin-bottom: 12px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.row select {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.buttons button {
+  flex: 1;
+  padding: 10px;
+  background: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background: #e0e0e0;
+}
+
+#qrBox {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
