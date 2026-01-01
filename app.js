@@ -32,3 +32,16 @@ function qrGenerator() {
     colorLight: "#ffffff",
   });
 }
+downloadBtn.addEventListener("click", function () {
+  let img = qrBox.querySelector("img");
+  if (img !== null) {
+    let imgAtri = img.getAttribute("src");
+    downloadBtn.setAttribute("href", imgAtri);
+  } else {
+    downloadBtn.setAttribute(
+      "href",
+      `${document.querySelector("canvas").toDataURL()}`
+    );
+  }
+  downloadBtn.download = "qr-code.png";
+});
